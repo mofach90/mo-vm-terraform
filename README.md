@@ -1,1 +1,1 @@
-# gcp-vm-terraform
+# mo-vm-terraform
